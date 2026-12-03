@@ -1,0 +1,4 @@
+cell_line,drug1_smiles,drug2_smiles
+A549,CCO,CCN
+HEPG2,c1ccccc1,CCO
+MCF7,CC(=O)O,CCO
