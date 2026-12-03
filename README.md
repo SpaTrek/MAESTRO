@@ -82,24 +82,6 @@ drug-conditioned latent cellular state, and the effective gene-level
 latent-state displacement. These outputs are meant to be read as model-derived
 hypotheses rather than as measured mechanism.
 
-## Terminology
-
-| manuscript term | code identifier |
-| --- | --- |
-| MAESTRO | `MAESTRO` |
-| Neural Graph ODE module (GraphODE) | `NeuralGraphODE` (`model.graph_ode`) |
-| Pathway-Guided Sparse Expert Router | `PathwayGuidedExpertRouter` (`model.pathway_moe`) |
-| Dynamic Synergistic Integrator (PDRouter) | `DynamicSynergisticIntegrator` (`model.pd_router`) |
-| drug-conditioned latent cellular state | output of `model.pd_router`, `latent_fusion` in the interpretation dict |
-| gene-level latent-state displacement | `graph_ode_delta`, `graph_delta_norm` |
-| pathway-routing weights | `d1_weights`, `d2_weights` |
-| pathway selection | `d1_indices`, `d2_indices` |
-| model interpretation / model-derived hypotheses | `predict_frame(..., interpret=True)` |
-
-Submodule attribute names (`graph_ode`, `pathway_moe`, `pd_router`) and the keys of
-the interpretation dict are kept stable so that released checkpoints and existing
-analysis scripts keep working.
-
 ## Layout
 
 ```
